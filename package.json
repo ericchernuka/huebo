@@ -19,7 +19,7 @@
     "oxlint": "1.91.0",
     "oxlint-tsgolint": "^7.0.2006",
     "playwright": "~1.64.1",
-    "typescript": "^7.0.2",
+    "typescript": "7.1.1-rc",
     "vite": "^8.3.6",
     "vitest": "^5.1.0",
     "vitest-browser-react": "^2.3.0"
